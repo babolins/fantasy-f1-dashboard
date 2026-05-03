@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+*.db
+.pytest_cache/
+
+# uv
+.python-version
+
+# Node
+frontend/node_modules/
+
+# Vite build output (generated — not committed)
+backend/app/static/
+!backend/app/static/.gitkeep
+
+# data/ mirrors /data in Docker — commit the directory skeleton, not the contents
+data/*.db
+data/fastf1_cache/*
+!data/fastf1_cache/.gitkeep
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

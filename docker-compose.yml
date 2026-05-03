@@ -1,0 +1,19 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    volumes:
+      # Persist the SQLite database between container restarts
+      - f1_data:/data
+
+volumes:
+  f1_data:
+    name: ${F1_DATA_VOLUME_NAME:-f1_data}
+    external: true
+
+networks:
+  default:
+    name: ${COMPOSE_NETWORK:-f1_dashboard_network}
+    external: true
